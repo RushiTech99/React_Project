@@ -1,0 +1,119 @@
+
+.hero-aboutus {
+  background-color: #1a1a1a;
+  background-size: cover;
+  background-image: url('abt3.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: -20px 20px 20px;
+  padding: 100px 20px;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  flex-wrap: wrap;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+
+
+.hero-content-aboutus {
+  max-width: 500px;
+}
+
+.hero-content-aboutus h1 {
+  font-size: 40px;
+  color: #000000;
+  margin-bottom: -5px;
+}
+
+.hero-content-aboutus h2 {
+  font-size: 28px;
+  color: #000000;
+}
+
+.highlight-aboutus {
+  font-size: 50px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.highlight2-aboutus {
+  font-size: 38px;
+color: #fff8f8;
+  font-weight: bold;
+}
+
+.aboutus-section {
+  position: relative;
+  display: flex;
+  align-items: stretch; /* Changed from center to stretch full height */
+  justify-content: space-between;
+  padding: 0 40px;
+  background-color: #f8f8f3;
+  border-radius: 20px;
+  margin: 40px 20px;
+  gap: 40px;
+  flex-wrap: wrap;
+   height: 500px; /* Optional: fix section height for better control */
+}
+
+.aboutus-left,
+.aboutus-right {
+  flex: 1;
+  min-width: 280px;
+}
+
+.aboutus-left h1 {
+  font-size: 88px;
+  margin-top: 20px;
+  margin-left: 30px; 
+  font-weight: bold;
+  line-height: 1.2;
+  color: #1a1a1a;
+}
+
+
+
+.aboutus-left p {
+  margin-top: 20px;
+  margin-bottom: 40px; ;
+
+  font-size: 18px;
+  color: #333;
+  line-height: 1.8;
+  max-width: 500px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+/* Right image part */
+.aboutus-right {
+  height: 500px;
+  background-image: url('https://i.pinimg.com/1200x/35/15/30/3515302d023a2ed3c03b662f09549501.jpg'); /* Replace with your actual path */
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  margin: 0 -40px; /* Only negative margin on the right */
+  margin-bottom: -40px; /* Adjust as needed */
+  flex: 1;
+}
+
+/* Center logo overlapping both sections */
+.aboutus-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.aboutus-logo {
+  width: 220px;
+  height: auto;
+ 
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Casual Shirt",
+    "price": "199",
+    "image": "images/product1.jpg",
+    "badge": "New"
+  },
+  {
+    "id": 2,
+    "name": "Kurti",
+    "price": "599",
+    "image": "images/product2.jpg",
+    "badge": "Hot"
+  },
+  
+  {
+    "id": 3,
+    "name": "Casual T-Shirt",
+    "price": "199",
+    "image": "images/product3.jpg",
+    "badge": "New"
+  },
+  {
+    "id": 4,
+    "name": "Baggy jeans",
+    "price": "799",
+    "image": "images/product4.jpg",
+    "badge": "Limited"
+  },
+  {
+    "id": 5,
+    "name": "Jacket",
+    "price": "1299",
+    "image": "images/product5.jpg",
+    "badge": "Hot"
+  },
+  {
+    "id": 6,
+    "name": "kurta",
+    "price": "1999",
+    "image": "images/product6.jpg",
+    "badge": "Trending"
+  },
+  {
+    "id": 7,
+    "name": "Summer outfit",
+    "price": "1999",
+    "image": "images/product7.jpg",
+    "badge": "Best"
+  }
+]

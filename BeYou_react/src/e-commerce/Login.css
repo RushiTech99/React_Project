@@ -1,0 +1,164 @@
+/* Global resets */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #b4c18e;
+}
+
+/* Container setup */
+.login-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-box {
+  display: flex;
+  width: 900px;
+  height: 520px;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Left Side */
+.login-left {
+  flex: 1;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-left h2 {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.login-left p {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Form and Inputs */
+.login-form .input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.login-form .input-group i {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #888;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px 12px 12px 40px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f3f1fb;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.login-form input:focus {
+  border-color: #4a9325;
+  outline: none;
+  background-color: #fff;
+}
+
+/* Login Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #11c92c, #69c43b);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+}
+
+/* Social login */
+.social-login-text {
+  text-align: center;
+  font-size: 13px;
+  margin: 25px 0 15px;
+  color: #444;
+  font-weight: 500;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 10px;
+}
+
+.social-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.google i {
+  color: #db4437;
+}
+
+.facebook i {
+  color: #3b5998;
+}
+
+/* Right Side */
+.login-right {
+  width: 50%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.logo-frame {
+  width: 300px;
+  height: 300px;
+  background-color: #fff;
+  border-radius: 24px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.2);
+}
+
+.logo-frame img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}

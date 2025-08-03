@@ -1,0 +1,116 @@
+.hero-arrival {
+  background-color: #1a1a1a;
+  background-size: cover;
+  background-image: url('Arrival.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: -20px 20px 20px;
+  padding: 100px 20px;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  flex-wrap: wrap;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+
+
+.hero-content-arrival {
+  max-width: 500px;
+}
+
+.hero-content-arrival h1 {
+  font-size: 40px;
+  color: #000000;
+  margin-bottom: -5px;
+}
+
+.hero-content-arrival h2 {
+  font-size: 28px;
+  color: #000000;
+}
+
+.highlight-arrival {
+  font-size: 50px;
+  color: #4e1700;
+  font-weight: bold;
+}
+
+.highlight2-arrival {
+  font-size: 38px;
+color: #4e1700;
+  font-weight: bold;
+}
+
+/* General Section Styling */
+.arrival-section {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Overlay on top of image */
+.arrival-section .overlay {
+  background: rgba(0, 0, 0, 0.5); /* semi-transparent dark layer */
+  padding: 40px;
+  text-align: center;
+  border-radius: 15px;
+}
+
+/* Headings and Paragraph */
+.arrival-section h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.arrival-section p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-group button {
+  padding: 12px 25px;
+  background-color: #ffffff;
+  color: #000;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn-group button:last-child {
+  background: transparent;
+  border: 2px solid #fff;
+  color: white;
+}
+
+.btn-group button:hover {
+  background-color: #000000;
+  color: #fff;
+}

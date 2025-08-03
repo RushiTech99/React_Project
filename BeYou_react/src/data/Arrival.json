@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Watches of Excellence",
+    "subtitle": "Timeless Designs",
+    "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+    "btn1": "Shop Now",
+    "btn2": "Shop Man",
+    "image": "watch1.png"
+  },
+  {
+    "id": 2,
+    "title": "Shoes That Speak",
+    "subtitle": "Comfort & Style",
+    "description": "Discover our new range of shoes crafted with precision and care.",
+    "btn1": "Explore",
+    "btn2": "Shop Men",
+    "image": "shoes.png"
+  },
+  {
+    "id": 3,
+    "title": "Makeup Essentials",
+    "subtitle": "Glow Every Day",
+    "description": "Curated makeup picks to enhance your daily glam routine.",
+    "btn1": "Browse",
+    "btn2": "Shop Women",
+    "image": "makeup.png"
+  },
+  {
+    "id": 4,
+    "title": "Accessories Hub",
+    "subtitle": "Finishing Touch",
+    "description": "The right accessories can transform your outfit into a masterpiece.",
+    "btn1": "Shop All",
+    "btn2": "New Arrivals",
+    "image": "accessories.png"
+  }
+]

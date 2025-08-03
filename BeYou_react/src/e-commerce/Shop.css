@@ -1,0 +1,112 @@
+
+/* Hero Section */
+.hero-shop {
+  background-color: #1a1a1a;
+  background-size: cover;
+  background-image: url('shop.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: -20px 20px 20px;
+  padding: 100px 20px;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  flex-wrap: wrap;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+
+
+.hero-content-shop {
+  max-width: 500px;
+}
+
+.hero-content-shop h1 {
+  font-size: 40px;
+  color: #000000;
+  margin-bottom: -5px;
+}
+
+.hero-content-shop h2 {
+  font-size: 28px;
+  color: #000000;
+}
+
+.highlight-shop {
+  font-size: 50px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.highlight2-shop {
+  font-size: 38px;
+color: #fff8f8;
+  font-weight: bold;
+}
+
+.hero-img {
+  max-width: 300px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.section-title {
+  font-size: 28px;
+  text-align: center;
+  margin: 40px 0 20px;
+  color: #333;
+}
+
+.product-section {
+  background-color: #f4f4f4;
+  padding: 20px 40px;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.product-card {
+  background: #fff;
+  padding: 20px;
+  width: 200px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.cart-btn {
+  background-color: #222222;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+
+.cart-btn:hover {
+  background-color: #1ccf05;
+  color: #222;
+}

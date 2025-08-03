@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "image": "https://www.bangalorewatchco.in/cdn/shop/files/mach1g2_ss_civilian_wrist_v2.0_800x.jpg?v=1712053043",
+    "title": "Wrist Watch",
+    "price": "1299"
+  },
+  {
+    "id": 2,
+    "image": "https://www.eyewearlabs.com/cdn/shop/files/1_d98fa425-93a3-4127-8a0c-8d590aa46735.png?v=1753279393",
+    "title": "Sunglasses",
+    "price": "599"
+  },
+  {
+    "id": 3,
+    "image": "https://5.imimg.com/data5/OF/GH/MY-7610375/handmade-men-s-short-leather-wallet.jpg",
+    "title": "Leather Wallet",
+    "price": "499"
+  },
+  {
+    "id": 4,
+    "image": "https://tt.bagatt.in/cdn/shop/files/BH8-BPK02-6919-4160.jpg?v=1747637819",
+    "title": "Backpack",
+    "price": "799"
+  },
+  {
+    "id": 5,
+    "image": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/6c9c80e0ff30456b872d110cec1f467b_9366/y-3-tech-cap.jpg",
+    "title": "Cap",
+    "price": "299"
+  },
+  {
+    "id": 6,
+    "image": "https://imagescdn.peterengland.com/img/app/product/3/39691909-14204120.jpg?auto=format&w=390",
+    "title": "Belt",
+    "price": "399"
+  },
+  {
+    "id": 7,
+    "image": "https://m.media-amazon.com/images/I/8143ZqGNPxL._UF350,350_QL80_.jpg",
+    "title": "Deodorant",
+    "price": "299"
+  },
+  {
+    "id": 8,
+    "image": "https://www.thementhing.com/cdn/shop/files/the-men-thing-steel-bracelets-monarch-20mm-pure-titanium-steel-bracelet-for-men-boy-8inch-1170970617.jpg?v=1748868961",
+    "title": "bracelet",
+    "price": "399"
+  }
+]
